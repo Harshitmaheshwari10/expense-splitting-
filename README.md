@@ -26,11 +26,6 @@ Deployment link - https://expense-splitting.vercel.app/
 
 ## Getting Started
 
-### Prerequisites
-
-- Node.js (version 16 or higher)
-- npm or yarn
-
 ### Installation
 
 ```bash
